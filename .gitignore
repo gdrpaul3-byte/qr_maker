@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+
+# Generated QR/image output should stay outside the repo
+*.png
+*.svg
+*.3mf
